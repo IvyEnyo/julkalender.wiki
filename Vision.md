@@ -2,4 +2,4 @@
 
 Vision! 
 
-Skapa en adventskalender där vi vill förmedla en känsla av julglädje och fridfullhet. 
+Skapa en julkalender för de som inte vill ha det så "juligt".
