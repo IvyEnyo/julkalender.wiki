@@ -15,5 +15,12 @@ Vecka 49, träffas vi varje dag och inför vecka nummer 50 får vi diskutera fra
 Meddelar sjukdom/läkarbesök med mera genom Facebook eller på ett möte. 
 5-15 minuter är okej men helst inte och 30 minuter är inte okej. 
 
+### Arbetsfördelning
+Genom funktionen issues delar vi upp uppgifterna. 
+Genom committs och Facebook har vi koll på att våra delmål blir gjorda. 
+
+
 ### Konfliktlösning 
 Är det något som är problem tas det direkt. 
+
+
